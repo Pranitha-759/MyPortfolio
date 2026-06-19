@@ -1,0 +1,58 @@
+SARIPUDI PRANITHA
+Senior Frontend Developer & UI Architect
+Email: pranitha.saripudi@gmail.com | Phone: +1 (555) 019-2834 | Location: San Francisco, CA
+GitHub: github.com/pranithasaripudi | LinkedIn: linkedin.com/in/pranithasaripudi
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+Passionate, detail-oriented Frontend Developer with 5+ years of experience building
+responsive, high-performance web applications. Expert in JavaScript, React.js, and
+modern CSS frameworks like Tailwind CSS. Proven track record of optimizing page load
+performance, establishing robust design systems, and collaborating with cross-functional
+teams to deliver premium user experiences.
+
+================================================================================
+TECHNICAL SKILLS
+================================================================================
+- Frontend: HTML5, CSS3, JavaScript (ES6+), React.js, React Router, Redux, Tailwind CSS, Bootstrap
+- Tools: Git, GitHub, VS Code, Figma, Vite, Webpack, npm/yarn
+- Other: RESTful APIs, Responsive Web Design, Web Performance Optimization, Web Accessibility (a11y)
+
+================================================================================
+PROFESSIONAL EXPERIENCE
+================================================================================
+Senior Frontend Engineer | TechVibe Solutions
+June 2024 - Present
+- Spearheaded the redesign of the core SaaS dashboard, improving Lighthouse performance scores by 35%.
+- Implemented reusable component libraries using React and Tailwind CSS, reducing team development time by 20%.
+- Led a team of 3 developers in migrating a legacy jQuery app to React, delivering 2 weeks ahead of schedule.
+
+Freelance Frontend Developer | Self-Employed
+January 2022 - May 2024
+- Developed responsive landing pages, e-commerce stores, and custom web applications for 15+ global clients.
+- Built interactive features and smooth scroll animations using Framer Motion and GSAP.
+- Integrated headless CMS architectures (Contentful, Strapi) with modern frontend frameworks.
+
+Frontend Development Intern | PixelCraft Studios
+May 2021 - December 2021
+- Assisted in building client websites using HTML, CSS, JavaScript, and Bootstrap.
+- Optimized web assets for mobile layouts and cross-browser compatibility.
+- Wrote unit tests for key React components, increasing test coverage by 15%.
+
+================================================================================
+EDUCATION & CERTIFICATIONS
+================================================================================
+Bachelor of Science in Computer Science
+State University | Graduated 2021
+
+- Meta Front-End Developer Professional Certificate (Coursera)
+- React Nanodegree (Udacity)
+- Responsive Web Design Certification (freeCodeCamp)
+
+================================================================================
+ACHIEVEMENTS
+================================================================================
+- Completed 40+ production web projects.
+- Active open-source contributor to React-based libraries.
+- Maintainer of a popular Tailwind CSS component repository (1k+ GitHub stars).
